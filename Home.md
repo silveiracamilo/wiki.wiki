@@ -1,0 +1,2 @@
+Olá isso é uma wiki de tecnologias!!!
+Bem-vindo.
