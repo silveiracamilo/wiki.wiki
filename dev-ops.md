@@ -1,0 +1,1 @@
+Sobre configurações de servidores.
