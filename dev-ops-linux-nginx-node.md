@@ -5,9 +5,8 @@ https://medium.com/@nishankjaintdk/setting-up-a-node-js-app-on-a-linux-ami-on-an
 
 `$: npm install express`
 
-`//code
-
-var express = require('express');
+//code
+`var express = require('express');
 var app = express();
 
 app.get('/', function (req, res) {
