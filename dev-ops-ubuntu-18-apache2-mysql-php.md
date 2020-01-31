@@ -7,6 +7,10 @@ comente as seguintes propriedades:
 #bind-address
 
 --Adicionando usuário e suas permissões para conectar externamente
+entrar em mysql
+
+$ mysql
+$ mysql>
 
 CREATE USER 'usersite'@'%' IDENTIFIED BY 'pass123';
 
