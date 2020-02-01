@@ -17,3 +17,16 @@ CREATE USER 'usersite'@'%' IDENTIFIED BY 'pass123';
 GRANT ALL PRIVILEGES ON *.* TO 'usersite'@'%';
 
 FLUSH PRIVILEGES;
+
+----Mod rewrite
+$: a2enmod rewrite
+
+$: vi /etc/apache2/sites-available/000-default.conf
+
+adicionar em :<VirtualHost *:80>
+
+    <Directory /var/www/html>
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride All
+        Require all granted
+    </Directory>
