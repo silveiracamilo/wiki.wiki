@@ -12,3 +12,7 @@ https://br.wordpress.org/plugins/header-footer/
 
 ### Post SMTP
 https://br.wordpress.org/plugins/post-smtp/
+
+
+### Redirection
+https://br.wordpress.org/plugins/redirection/
