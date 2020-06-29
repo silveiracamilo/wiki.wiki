@@ -9,6 +9,9 @@ Empresa com home hub (central de comunicação entre dispositivos/nuvem/componen
 ### Broadlink
 [https://ibroadlink.com/](https://ibroadlink.com/)
 
+### BROADLINK: Porque você NÃO deve comprar
+https://www.youtube.com/watch?v=yjv1uxBh0qQ
+
 ### Tuya
 [https://go.tuya.com/en/productDetail?code=83jt6kkktau3](https://go.tuya.com/en/productDetail?code=83jt6kkktau3)
 
@@ -17,3 +20,4 @@ Empresa com home hub (central de comunicação entre dispositivos/nuvem/componen
 
 ### Google Nest Mini
 [https://store.google.com/br/product/google_nest_mini](https://store.google.com/br/product/google_nest_mini)
+
