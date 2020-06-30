@@ -18,6 +18,11 @@ https://www.youtube.com/watch?v=yjv1uxBh0qQ
 ### Amazon Echo Dot
 [https://www.amazon.com.br/Echo-Dot-3%C2%AA-Gera%C3%A7%C3%A3o-Cor-Preta/dp/B07PDHSJ1H](https://www.amazon.com.br/Echo-Dot-3%C2%AA-Gera%C3%A7%C3%A3o-Cor-Preta/dp/B07PDHSJ1H)
 
+https://www.tomsguide.com/us/how-to-use-alexa,review-3488.html
+
 ### Google Nest Mini
 [https://store.google.com/br/product/google_nest_mini](https://store.google.com/br/product/google_nest_mini)
+
+### Open Hab
+https://www.openhab.org/
 
