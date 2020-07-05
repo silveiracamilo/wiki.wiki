@@ -7,10 +7,10 @@ A resistência causa uma queda de tensão em determinada parte do circuito elét
 ## Código de cores resistores 3 faixas
 Para resistores de 3 faixas é utilizada a tabela abaixo seguindo as orientações citadas.
 
-1.ª Faixa: mostra o primeiro algarismo do valor da resistência.
-2.ª Faixa: mostra o segundo algarismo da resistência.
-3.ª Faixa: mostra quantos zeros devem ser adicionados a resistência.
-4.ª Faixa: tolerância
+1. Faixa: mostra o primeiro algarismo do valor da resistência.
+2. Faixa: mostra o segundo algarismo da resistência.
+3. Faixa: mostra quantos zeros devem ser adicionados a resistência.
+4. Faixa: tolerância
 Obs: Para os resistores de 3 faixas a tolerância pode ser considerada em ± 20%, sendo definido sem cor.
 
 ![](https://www.mundodaeletrica.com.br/i/766/3-faixas-600.webp)
