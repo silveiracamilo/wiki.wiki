@@ -25,3 +25,21 @@ Obs: Para os resistores de 3 faixas a tolerância pode ser considerada em ± 20%
 ### 2ª lei de Ohm:
 
 ![](https://s2.static.brasilescola.uol.com.br/img/2019/06/segunda-lei-de-ohm.jpg)
+
+#### Para calcular o resistor adequado para o led você vai precisar:
+
+* Da tensão da fonte de alimentação, ou seja, quantos volts você vai usar para alimentar seu led,
+* Da tensão suportada pelo seu led em volts,
+* E da corrente suportada pelo seu led em ampares
+* Ao iniciar algum cálculo é preciso saber todos os parâmetros do led que serão necessários, porque assim você vai saber a tensão e corrente limitada.
+
+A fórmula para calcular um resistor adequado para led é:
+
+![](https://www.mundodaeletrica.com.br/i/5379/1-600.webp)
+* R = (TensaoEntrada-TensaoLed)/CorrenteLed
+* R = (9-4.5)/0.02 = 225 ohms (20mA do led para amper dividir por 1000, A = mA/1000)  
+
+* R é a resistência em ohms do resistor adequado para o LED, isso é o que você tem que descobrir.
+* V é a fonte de tensão que você vai usar no LED.
+* V led é a tensão em volts do LED.
+* I é a corrente do LED em amperes
