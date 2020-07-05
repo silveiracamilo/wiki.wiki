@@ -13,7 +13,7 @@ Para resistores de 3 faixas é utilizada a tabela abaixo seguindo as orientaçõ
 4ª Faixa: tolerância
 Obs: Para os resistores de 3 faixas a tolerância pode ser considerada em ± 20%, sendo definido sem cor.
 
-
+![](https://www.mundodaeletrica.com.br/i/766/3-faixas-600.webp)
 
 ## Lei de ohms
 
