@@ -4,7 +4,8 @@ https://br.wordpress.org/plugins/wordpress-seo/
 ### Contact Form 7
 https://br.wordpress.org/plugins/contact-form-7/
 
-`<script type="text/javascript">
+`
+<script type="text/javascript">
 //trava botão do form após 1º click e destrava após ter enviado e limpado os campos
 var disableSubmit = false;
 jQuery(function(){
@@ -22,7 +23,8 @@ jQuery(function(){
         disableSubmit = false;
     }, false );
 });
-</script>`
+</script>
+`
 
 ### Contactic
 https://br.wordpress.org/plugins/contactic/
