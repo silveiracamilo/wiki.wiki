@@ -25,3 +25,6 @@ https://br.wordpress.org/plugins/gotmls/
 
 ### All In One WP Security & Firewall
 https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/
+
+### Simple Custom CSS and JS
+https://br.wordpress.org/plugins/custom-css-js/
