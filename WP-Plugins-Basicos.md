@@ -4,26 +4,27 @@ https://br.wordpress.org/plugins/wordpress-seo/
 ### Contact Form 7
 https://br.wordpress.org/plugins/contact-form-7/
 
-<script type="text/javascript">
-//trava botão do form após 1º click e destrava após ter enviado e limpado os campos
-var disableSubmit = false;
-jQuery(function(){
-    jQuery('input.wpcf7-submit[type="submit"]').click(function() {
-        jQuery(':input[type="submit"]').attr('value',"Enviando...")
-        if (disableSubmit == true) {
-            return false;
-        }
-        disableSubmit = true;
-        return true;
-    })
+## Travando botão do form após 1º click
 
-    document.addEventListener( 'wpcf7submit', function( event ) {
-        jQuery(':input[type="submit"]').attr('value',"Enviar")
-        disableSubmit = false;
-    }, false );
-});
-</script>
-***
+    <script type="text/javascript">
+    //trava botão do form após 1º click e destrava após ter enviado e limpado os campos
+    var disableSubmit = false;
+    jQuery(function(){
+        jQuery('input.wpcf7-submit[type="submit"]').click(function() {
+            jQuery(':input[type="submit"]').attr('value',"Enviando...")
+            if (disableSubmit == true) {
+                return false;
+            }
+            disableSubmit = true;
+            return true;
+        })
+    
+        document.addEventListener( 'wpcf7submit', function( event ) {
+            jQuery(':input[type="submit"]').attr('value',"Enviar")
+            disableSubmit = false;
+        }, false );
+    });
+    </script>
 
 
 
