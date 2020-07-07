@@ -4,7 +4,7 @@ https://br.wordpress.org/plugins/wordpress-seo/
 ### Contact Form 7
 https://br.wordpress.org/plugins/contact-form-7/
 
-## Travando botão do form após 1º click
+#### Travando botão do form após 1º click
 
     <script type="text/javascript">
     //trava botão do form após 1º click e destrava após ter enviado e limpado os campos
