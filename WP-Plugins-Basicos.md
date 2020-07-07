@@ -1,3 +1,6 @@
+### Yoast SEO
+https://br.wordpress.org/plugins/wordpress-seo/
+
 ### Contact Form 7
 https://br.wordpress.org/plugins/contact-form-7/
 
