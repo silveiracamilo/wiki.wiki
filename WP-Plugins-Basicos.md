@@ -54,3 +54,6 @@ https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/
 
 ### Simple Custom CSS and JS
 https://br.wordpress.org/plugins/custom-css-js/
+
+### Coming Soon Page, Under Construction & Maintenance Mode by SeedProd
+https://br.wordpress.org/plugins/coming-soon/
