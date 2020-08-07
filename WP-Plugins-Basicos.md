@@ -1,3 +1,6 @@
+### Elementor
+https://br.wordpress.org/plugins/elementor/
+
 ### Yoast SEO
 https://br.wordpress.org/plugins/wordpress-seo/
 
