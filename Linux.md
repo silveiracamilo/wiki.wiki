@@ -6,5 +6,9 @@
 ### Copiando arquivo da maquina para o servidor
     scp -i easyqasaproducao.pem /Users/apple/Documents/camilo/jobs/unius/janpro/assets/easyqasalite_20200911.zip ubuntu@ec2-52-67-231-174.sa-east-1.compute.amazonaws.com:/var/www/html/
 
+### Verificar o espaço livre em disco no Linux
+    df -h
 
+### Verificar memoria
+    top
 
