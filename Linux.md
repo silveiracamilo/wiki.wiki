@@ -12,3 +12,8 @@
 ### Verificar memoria
     top
 
+### Compactar arquivo
+    zip -r easyqasalite_20200911.zip easyqasalite
+
+### DesCompactar arquivo
+    unzip easyqasalite_20200911_clearcache.zip
