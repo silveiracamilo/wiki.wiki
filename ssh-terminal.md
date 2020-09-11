@@ -1,0 +1,1 @@
+scp -i odonto-content.pem -f /Users/apple/Documents/camilo/jobs/unius/odontocontent/assets/epub/lib/utils/request.js ubuntu@ec2-100-24-1-183.compute-1.amazonaws.com/home/app/odonto-now-app-web/node_modules/epub/lib/utils/
