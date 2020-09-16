@@ -60,3 +60,6 @@ https://br.wordpress.org/plugins/custom-css-js/
 
 ### Coming Soon Page, Under Construction & Maintenance Mode by SeedProd
 https://br.wordpress.org/plugins/coming-soon/
+
+### Display Posts – Easy lists, grids, navigation, and more
+https://br.wordpress.org/plugins/display-posts-shortcode/
