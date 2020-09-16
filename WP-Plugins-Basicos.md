@@ -64,6 +64,9 @@ https://br.wordpress.org/plugins/coming-soon/
 ### Display Posts – Easy lists, grids, navigation, and more
 https://br.wordpress.org/plugins/display-posts-shortcode/
 
+### Google Captcha for form (reCaptcha da BestWebSoft)
+https://br.wordpress.org/plugins/google-captcha/
+
 ## Woocommerce
 
 ### WooCommerce
