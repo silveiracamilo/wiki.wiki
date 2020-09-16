@@ -63,3 +63,11 @@ https://br.wordpress.org/plugins/coming-soon/
 
 ### Display Posts – Easy lists, grids, navigation, and more
 https://br.wordpress.org/plugins/display-posts-shortcode/
+
+## Woocommerce
+
+### WooCommerce
+https://br.wordpress.org/plugins/woocommerce/
+
+### Perfect Brands for WooCommerce
+https://br.wordpress.org/plugins/perfect-woocommerce-brands/
