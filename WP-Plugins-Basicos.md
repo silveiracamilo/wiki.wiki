@@ -74,3 +74,9 @@ https://br.wordpress.org/plugins/woocommerce/
 
 ### Perfect Brands for WooCommerce
 https://br.wordpress.org/plugins/perfect-woocommerce-brands/
+
+
+## Vue (Site static)
+
+### GridSome 
+https://gridsome.org/
