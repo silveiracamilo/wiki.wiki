@@ -42,9 +42,11 @@ https://br.wordpress.org/plugins/header-footer/
 ### Post SMTP
 https://br.wordpress.org/plugins/post-smtp/
 
-
 ### Redirection
 https://br.wordpress.org/plugins/redirection/
+
+### Advanced Custom Fields
+https://wordpress.org/plugins/advanced-custom-fields/
 
 ### Sucuri Security
 https://br.wordpress.org/plugins/sucuri-scanner/
