@@ -17,3 +17,9 @@
 
 ### DesCompactar arquivo
     unzip easyqasalite_20200911_clearcache.zip
+
+### ver lista de crons configurados no server
+    crontab -l
+
+### adicionando crons
+    crontab -e
