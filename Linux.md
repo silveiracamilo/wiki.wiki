@@ -23,3 +23,6 @@
 
 ### adicionando crons
     crontab -e
+
+### Lets encrypt gerando ssl
+    sudo certbot --apache -d your_domain -d www.your_domain
