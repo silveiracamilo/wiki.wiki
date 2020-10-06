@@ -48,3 +48,4 @@ console.log('resultado: R$',resultado);
 
 </pre>
 
+ref: https://pt.wikihow.com/Calcular-Quilowatts-Hora
