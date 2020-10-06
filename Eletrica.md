@@ -16,17 +16,35 @@ Exemplo: se a energia custa 17 centavos/kWh, manter o ventilador ligado custará
 Lembre-se de que as estimativas baseadas na potência listada representam um valor máximo. Na realidade, você terá que pagar menos do que isso.
 Se você estiver examinando uma área diferente daquela em que vive, pesquise na internet qual é o custo da eletricidade no local desejado.
 
-### Calculo para descobrir consumo mensal 24h ligado
+### Calculo para descobrir consumo mensal de mac mini, 24h ligados por 30 dias
 
 <pre>
 
-let potenciaW = 300;
+let potenciaW = 85;
 let horasDia = 24;
 let dias = 30;
 let valorHora = 0.80;
+let kwh = (potenciaW * (horasDia*dias))/1000;
+let resultado = (kwh * valorHora);
 
-let resultado = ((potenciaW * (horasDia*dias)) * valorHora)/1000;
-
-console.log('resultado: ', resultado);
+console.log('kwh mês: ', kwh,'KWh');
+console.log('resultado: R$',resultado);
 
 </pre>
+
+### Calculo para descobrir consumo mensal de chuveiro, ligado 30min/dia por 30 dias
+
+<pre>
+
+let potenciaW = 6000;
+let horasDia = .5;
+let dias = 30;
+let valorHora = 0.80;
+let kwh = (potenciaW * (horasDia*dias))/1000;
+let resultado = (kwh * valorHora);
+
+console.log('kwh mês: ', kwh,'KWh');
+console.log('resultado: R$',resultado);
+
+</pre>
+
