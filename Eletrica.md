@@ -16,7 +16,7 @@ Exemplo: se a energia custa 17 centavos/kWh, manter o ventilador ligado custará
 Lembre-se de que as estimativas baseadas na potência listada representam um valor máximo. Na realidade, você terá que pagar menos do que isso.
 Se você estiver examinando uma área diferente daquela em que vive, pesquise na internet qual é o custo da eletricidade no local desejado.
 
-### Calculo para descobrir consumo mensal de mac mini, 24h ligados por 30 dias
+### Calculo para descobrir consumo mensal de mac mini, ligado 24h/dia por 30 dias
 
 <pre>
 
