@@ -110,3 +110,8 @@ minikube   Ready     master    1m        v1.10.0
 
 
 Nesse caso somente temos um, afinal estamos rodando o minikube justamente por esse motivo, para roda-lo quando temos somente uma máquina. Lembre-se, ele é recomendado somente para estudos, nunca em produção.
+
+
+
+# Instalar Virtual Box
+https://www.virtualbox.org/wiki/Downloads
