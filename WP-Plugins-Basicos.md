@@ -96,6 +96,12 @@ https://woocommerce.com/products/woocommerce-gateway-paypal-powered-by-braintree
 ### Woocommerce Pagar.me
 https://wordpress.org/plugins/woocommerce-pagarme/
 
+### Woocommerce Wirecard
+https://br.wordpress.org/plugins/woo-moip-official/
+
+### Woocommerce Mercado Pago
+https://br.wordpress.org/plugins/woocommerce-mercadopago/
+
 ## Vue (Site static)
 
 ### GridSome 
