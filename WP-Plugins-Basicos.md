@@ -90,6 +90,12 @@ https://wordpress.org/plugins/paypal-brasil-para-woocommerce/
 ### Woocommerce Cielo
 https://github.com/silveiracamilo/woocommerce-cielo
 
+### Woocommerce Braintree
+https://woocommerce.com/products/woocommerce-gateway-paypal-powered-by-braintree/
+
+### Woocommerce Pagar.me
+https://wordpress.org/plugins/woocommerce-pagarme/
+
 ## Vue (Site static)
 
 ### GridSome 
