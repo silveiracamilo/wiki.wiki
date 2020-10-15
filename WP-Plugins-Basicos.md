@@ -77,6 +77,18 @@ https://br.wordpress.org/plugins/woocommerce/
 ### Perfect Brands for WooCommerce
 https://br.wordpress.org/plugins/perfect-woocommerce-brands/
 
+### WooCommerce Pagseguro
+https://github.com/pagseguro/woocommerce/
+https://github.com/pagseguro/woocommerce/raw/master/woocommerce-pagseguro-oficial.zip
+
+### WooCommerce Iugu
+https://wordpress.org/plugins/iugu-woocommerce/
+
+### Woocommerce Paypal
+https://wordpress.org/plugins/paypal-brasil-para-woocommerce/
+
+### Woocommerce Cielo
+https://github.com/silveiracamilo/woocommerce-cielo
 
 ## Vue (Site static)
 
