@@ -90,6 +90,9 @@ https://wordpress.org/plugins/paypal-brasil-para-woocommerce/
 ### Woocommerce Cielo
 https://github.com/silveiracamilo/woocommerce-cielo
 
+### Woocommerce Braspag
+https://br.wordpress.org/plugins/woo-checkout-braspag/
+
 ### Woocommerce Braintree
 https://woocommerce.com/products/woocommerce-gateway-paypal-powered-by-braintree/
 
