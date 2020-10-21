@@ -37,10 +37,10 @@ O crontab respeita esta sintaxe.
 
 de 10 em 10 min<br>
 */10 * * * *
-<br>
+<br><br>
 todo dia as 18h30<br>
 30 18 * * *
-<br>
+<br><br>
 todo dia 1 as 18h30<br>
 30 18 1 * *
 
