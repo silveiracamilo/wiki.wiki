@@ -24,5 +24,23 @@
 ### adicionando crons
     crontab -e
 
+O crontab respeita esta sintaxe.
+- - - - -
+| | | | |
+| | | | +-----   dia da semana (0 - 6) (domingo=0)
+| | | +-------   mês (1 - 12)
+| | +---------  dia do mês (1 - 31)
+| +-----------  hora (0 - 23)
++------------- minuto (0 - 59)  
+
+de 10 em 10 min
+*/10 * * * *
+
+todo dia as 18h30
+30 18 * * *
+
+todo dia 1 as 18h30
+30 18 1 * *
+
 ### Lets encrypt gerando ssl
     sudo certbot --apache -d your_domain -d www.your_domain
