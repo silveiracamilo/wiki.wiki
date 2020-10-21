@@ -35,7 +35,7 @@ O crontab respeita esta sintaxe.
 +------------- minuto (0 - 59)  
 </pre>
 
-de 10 em 10 min
+de 10 em 10 min<br>
 */10 * * * *
 
 todo dia as 18h30
