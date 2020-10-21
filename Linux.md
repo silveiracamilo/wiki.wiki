@@ -24,6 +24,7 @@
 ### adicionando crons
     crontab -e
 
+<pre>
 O crontab respeita esta sintaxe.
 - - - - -
 | | | | |
@@ -32,6 +33,7 @@ O crontab respeita esta sintaxe.
 | | +---------  dia do mês (1 - 31)
 | +-----------  hora (0 - 23)
 +------------- minuto (0 - 59)  
+</pre>
 
 de 10 em 10 min
 */10 * * * *
