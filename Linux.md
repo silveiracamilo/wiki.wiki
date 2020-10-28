@@ -50,3 +50,6 @@ todo dia 1 as 18h30<br>
 
 ### Copiando chave publica
 <pre>pbcopy < ~/.ssh/id_rsa.pub</pre>
+
+### Verificando espaço em disco consumido por pastas
+<pre>du -hsx * | sort -rh | head -20</pre>
