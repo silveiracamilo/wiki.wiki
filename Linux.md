@@ -46,3 +46,7 @@ todo dia 1 as 18h30<br>
 
 ### Lets encrypt gerando ssl
     sudo certbot --apache -d your_domain -d www.your_domain
+
+
+### Copiando chave publica
+<pre>pbcopy < ~/.ssh/id_rsa.pub</pre>
