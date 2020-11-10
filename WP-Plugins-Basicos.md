@@ -77,6 +77,12 @@ https://br.wordpress.org/plugins/woocommerce/
 ### Perfect Brands for WooCommerce
 https://br.wordpress.org/plugins/perfect-woocommerce-brands/
 
+### WPC Composite Products for WooCommerce
+https://wordpress.org/plugins/wpc-composite-products/
+
+### WPC Product Bundles for WooCommerce
+https://wordpress.org/plugins/woo-product-bundle/
+
 ### WooCommerce Pagseguro
 https://github.com/pagseguro/woocommerce/
 https://github.com/pagseguro/woocommerce/raw/master/woocommerce-pagseguro-oficial.zip
