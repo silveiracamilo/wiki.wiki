@@ -9,7 +9,7 @@ Servidor
 - Tem ações programadas? (Cron)
 - Tem CI configurado? Tem deploy no final configurado?
 - Tem testes? Unitarias, de uso?
-- Tem ambiente de homologação
+- Tem ambiente de homologação configurado?
 
 
 Back-End
@@ -19,14 +19,22 @@ Back-End
 - API: existe? È em Python usa framework?
 
 
-Front-End
+
+Front-End (Web)
+- Usa React de framework?
+- Qual versão do React?
+- Qual gateway de pagamento está sendo usado?
+
+
+
+Front-End (App)
 - React Native (confirma?)
 - Qual versão do React?
-
-
-App
 - Tem processo de teste, usa Test Flight e App Center?
 
 
 Vou precisar de:
+- Tem alguma documentação, fluxograma, diagrama, do sistema, regra de negocio?
+- Lista de tarefas, a ser analisada.
 - Acessos aos repositórios existentes, podem me adicionar please, meu usuário tanto no GitHub ou Bitbucket é silveiracamilo@gmail.com
+
