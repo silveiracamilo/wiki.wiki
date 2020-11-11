@@ -91,6 +91,9 @@ https://wordpress.org/plugins/woo-product-bundle/
 https://github.com/pagseguro/woocommerce/
 https://github.com/pagseguro/woocommerce/raw/master/woocommerce-pagseguro-oficial.zip
 
+### Claudio Sanches - PagSeguro for WooCommerce
+https://br.wordpress.org/plugins/woocommerce-pagseguro/
+
 ### WooCommerce Iugu
 https://wordpress.org/plugins/iugu-woocommerce/
 
@@ -114,6 +117,15 @@ https://br.wordpress.org/plugins/woo-moip-official/
 
 ### Woocommerce Mercado Pago
 https://br.wordpress.org/plugins/woocommerce-mercadopago/
+
+### Facebook for WooCommerce
+https://br.wordpress.org/plugins/facebook-for-woocommerce/
+
+### Claudio Sanches - Correios for WooCommerce
+https://br.wordpress.org/plugins/woocommerce-correios/
+
+### Woocommerce JadLog frete
+https://github.com/Jadlog/woocommerce
 
 ## Vue (Site static)
 
