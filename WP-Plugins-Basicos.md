@@ -74,6 +74,10 @@ https://br.wordpress.org/plugins/google-captcha/
 ### WooCommerce
 https://br.wordpress.org/plugins/woocommerce/
 
+### ShortCodes
+https://docs.woocommerce.com/document/woocommerce-shortcodes/
+The [products] shortcode allows you to display products by post ID, SKU, categories, attributes, with support for pagination, random sorting, and product tags, replacing the need for multiples shortcodes such as  [featured_products], [sale_products], [best_selling_products], [recent_products], [product_attribute], and [top_rated_products], which are needed in versions of WooCommerce below 3.2. Review the examples below.
+
 ### Perfect Brands for WooCommerce
 https://br.wordpress.org/plugins/perfect-woocommerce-brands/
 
