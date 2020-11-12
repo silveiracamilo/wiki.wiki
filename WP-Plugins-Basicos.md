@@ -69,6 +69,9 @@ https://br.wordpress.org/plugins/display-posts-shortcode/
 ### Google Captcha for form (reCaptcha da BestWebSoft)
 https://br.wordpress.org/plugins/google-captcha/
 
+### Login No Captcha reCAPTCHA (Google)
+https://br.wordpress.org/plugins/login-recaptcha/
+
 ## Woocommerce
 
 ### WooCommerce
