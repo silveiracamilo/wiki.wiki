@@ -45,6 +45,9 @@ https://br.wordpress.org/plugins/post-smtp/
 ### Redirection
 https://br.wordpress.org/plugins/redirection/
 
+### CPT UI
+https://br.wordpress.org/plugins/custom-post-type-ui/
+
 ### Advanced Custom Fields
 https://wordpress.org/plugins/advanced-custom-fields/
 
