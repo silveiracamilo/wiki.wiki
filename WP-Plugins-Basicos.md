@@ -1,6 +1,9 @@
 ### All-in-One WP Migration
 https://br.wordpress.org/plugins/all-in-one-wp-migration/
 
+### WP Migrate DB – WordPress Migration Made Easy (backup sql)
+https://br.wordpress.org/plugins/wp-migrate-db/
+
 ### Elementor
 https://br.wordpress.org/plugins/elementor/
 
