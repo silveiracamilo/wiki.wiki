@@ -18,6 +18,12 @@
 ### DesCompactar arquivo
     unzip easyqasalite_20200911_clearcache.zip
 
+### Compactar tar gzip
+tar -czf projetos.tar.gz Projetos/
+
+### DesCompactar tar gzip
+tar -xzf projetos.tar.gz
+
 ### ver lista de crons configurados no server
     crontab -l
 
