@@ -81,6 +81,9 @@ https://br.wordpress.org/plugins/google-captcha/
 ### Login No Captcha reCAPTCHA (Google)
 https://br.wordpress.org/plugins/login-recaptcha/
 
+### WP 2FA – Two-factor Authentication for WordPress
+https://wordpress.org/plugins/wp-2fa/
+
 ### Parallax Image
 https://br.wordpress.org/plugins/parallax-image/
 
