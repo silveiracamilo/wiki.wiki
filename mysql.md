@@ -6,4 +6,4 @@
 
 # Run SQL File
 
-    mysql -h hostname -u user database < path/to/test.sql
+    mysql -h hostname -u user -peasyqasalite2265 database < path/to/test.sql
