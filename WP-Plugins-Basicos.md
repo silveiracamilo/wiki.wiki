@@ -44,6 +44,8 @@ https://br.wordpress.org/plugins/contactic/
 ### Head, Footer and Post Injections
 https://br.wordpress.org/plugins/header-footer/
 
+### Hide My WP Ghost – Security Plugin
+https://br.wordpress.org/plugins/hide-my-wp/
 
 ### Post SMTP
 https://br.wordpress.org/plugins/post-smtp/
