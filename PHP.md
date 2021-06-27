@@ -22,11 +22,15 @@ function forceRedirect($from, $to='/'){
 </pre>
 
 ### Formatando data
+<pre>
 date('d/m/Y', strtotime('2021-06-27'))
+</pre>
 
 ### Comparando duas datas
+<pre>
 $format = 'Y-m-d H:i';
 $data_inicio = get_field('data_inicio', $post_id);
 $agora = date_i18n($format);
 
 if(strtotime($agora)<strtotime($data_inicio)) {}
+</pre>
