@@ -20,3 +20,6 @@ function forceRedirect($from, $to='/'){
     }
 }
 </pre>
+
+### Formatando data
+date('d/m/Y', strtotime('2021-06-27'))
