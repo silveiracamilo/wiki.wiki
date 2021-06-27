@@ -32,5 +32,5 @@ $format = 'Y-m-d H:i';
 $data_inicio = get_field('data_inicio', $post_id);
 $agora = date_i18n($format);
 
-if(strtotime($agora)<strtotime($data_inicio)) {}
+if( strtotime($agora)<strtotime($data_inicio) ) { }
 </pre>
