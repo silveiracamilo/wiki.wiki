@@ -68,6 +68,9 @@ https://br.wordpress.org/plugins/gotmls/
 ### All In One WP Security & Firewall
 https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/
 
+### Really Simple SSL
+https://br.wordpress.org/plugins/really-simple-ssl/
+
 ### Simple Custom CSS and JS
 https://br.wordpress.org/plugins/custom-css-js/
 
