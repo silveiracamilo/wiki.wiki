@@ -10,6 +10,9 @@ https://br.wordpress.org/plugins/elementor/
 ### Yoast SEO
 https://br.wordpress.org/plugins/wordpress-seo/
 
+### Smart Slider 3
+https://br.wordpress.org/plugins/smart-slider-3/
+
 ### Contact Form 7
 https://br.wordpress.org/plugins/contact-form-7/
 
