@@ -7,6 +7,9 @@ https://br.wordpress.org/plugins/wp-migrate-db/
 ### Elementor
 https://br.wordpress.org/plugins/elementor/
 
+### Starter Templates – AI-Powered Templates for Elementor & Gutenberg
+https://br.wordpress.org/plugins/astra-sites/
+
 ### Yoast SEO
 https://br.wordpress.org/plugins/wordpress-seo/
 
